@@ -59,6 +59,10 @@ var (
 	// (its usage rose less than `RisePoints` in that hour): a routing problem, not a cap.
 	LastHourWastedSessions = 3
 
+	// RisePoints is the minimum usage increase (in points) in the last hour to consider the
+	// hour not wasted. Sessions with a rise below this threshold are treated as wasted.
+	RisePoints = 0.5
+
 	// `hold_minutes` needs moving when, over at least `HoldMinHolds` holds in `SuggestDays`, held
 	// items waited longer (the median hold) than a handed-off item waited to start (its runs' median
 	// `queue_wait_min`), or more than `HoldRanOutShare` of the holds ran out.
